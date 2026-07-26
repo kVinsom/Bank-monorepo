@@ -1,0 +1,16 @@
+[submodule "Bank-backend"]
+	path = Bank-backend
+	url = https://github.com/kVinsom/Bank-backend.git
+	branch = dev
+[submodule "Bank-exhange-rate-service"]
+	path = Bank-exhange-rate-service
+	url = https://github.com/kVinsom/Bank-exchange-rate-service.git
+	branch = dev
+[submodule "Bank-proto"]
+	path = Bank-proto
+	url = https://github.com/kVinsom/Bank-proto.git
+	branch = dev
+[submodule "Bank-repository-service"]
+	path = Bank-repository-service
+	url = https://github.com/kVinsom/Bank-repository-service.git
+	branch = dev
